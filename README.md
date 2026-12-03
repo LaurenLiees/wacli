@@ -124,3 +124,12 @@ Heavily inspired by [`whatsapp-cli`](https://github.com/vicentereig/whatsapp-cli
 ## License
 
 [MIT](LICENSE).
+
+
+## Code of Conduct
+
+This project and everyone participating in it is governed by our Code of Conduct.
+By participating, you are expected to uphold this code.
+
+Please report unacceptable behavior to the maintainers.
+Read the full text at [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
