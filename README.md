@@ -133,3 +133,12 @@ By participating, you are expected to uphold this code.
 
 Please report unacceptable behavior to the maintainers.
 Read the full text at [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+
+
+## 📦 Model Weights
+Model weights are for non-commercial research unless stated otherwise.
+Check model card for extra constraints.
+## ⚠️ Limitation
+No guarantee of safety or fairness.
+## 📄 License
+MIT
